@@ -3,7 +3,7 @@
 
   const API_BASE = "https://mental-health-score-1-1nd6.onrender.com";
 
-   const form = document.getElementById("predict-form");
+  const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
   const resetBtn = document.getElementById("reset-btn");
   const errorRetryBtn = document.getElementById("error-retry-btn");
